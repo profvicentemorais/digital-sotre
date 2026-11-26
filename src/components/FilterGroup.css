@@ -1,0 +1,42 @@
+.ds-filter-group {
+  border: none;
+  margin: 0 0 22px;
+  padding: 0;
+}
+
+.ds-filter-group:last-child {
+  margin-bottom: 0;
+}
+
+.ds-filter-group-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--dark-gray-2);
+  margin-bottom: 12px;
+  padding: 0;
+}
+
+.ds-filter-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ds-filter-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--dark-gray-2);
+  cursor: pointer;
+  user-select: none;
+}
+
+.ds-filter-input {
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  accent-color: var(--primary);
+  cursor: pointer;
+  flex-shrink: 0;
+}

@@ -1,0 +1,110 @@
+.ds-buybox {
+  display: flex;
+  flex-direction: column;
+}
+
+.ds-buybox-name {
+  margin: 0 0 8px;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--dark-gray);
+}
+
+.ds-buybox-reference {
+  margin: 0 0 14px;
+  font-size: 12px;
+  color: var(--dark-gray-3);
+}
+
+.ds-buybox-ratings {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.ds-buybox-stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 4px;
+  background-color: var(--warning);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.ds-buybox-rating {
+  font-size: 14px;
+  color: var(--light-gray);
+}
+
+.ds-buybox-prices {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.ds-buybox-price-main {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--dark-gray-2);
+}
+
+.ds-buybox-price-old {
+  font-size: 16px;
+  color: var(--light-gray-2);
+  text-decoration: line-through;
+}
+
+.ds-buybox-desc-block {
+  margin-bottom: 24px;
+}
+
+.ds-buybox-desc-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--light-gray);
+  margin-bottom: 6px;
+}
+
+.ds-buybox-description {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--dark-gray-2);
+}
+
+.ds-buybox-children {
+  margin-bottom: 8px;
+}
+
+.ds-buybox-cta {
+  width: 220px;
+  max-width: 100%;
+  height: 48px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--warning);
+  color: var(--white);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: filter 0.15s ease;
+}
+
+.ds-buybox-cta:hover {
+  filter: brightness(0.94);
+}
+
+.ds-buybox-feedback {
+  margin: 12px 0 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--success);
+}

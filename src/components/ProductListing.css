@@ -1,0 +1,41 @@
+.ds-product-grid {
+  display: grid;
+  gap: 24px;
+}
+
+.ds-product-grid--cols-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.ds-product-grid--cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.ds-product-empty {
+  background-color: var(--white);
+  border-radius: 4px;
+  padding: 48px 24px;
+  text-align: center;
+  color: var(--dark-gray-3);
+  font-size: 16px;
+}
+
+@media (max-width: 1080px) {
+  .ds-product-grid--cols-4 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 780px) {
+  .ds-product-grid--cols-4,
+  .ds-product-grid--cols-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .ds-product-grid--cols-4,
+  .ds-product-grid--cols-3 {
+    grid-template-columns: 1fr;
+  }
+}

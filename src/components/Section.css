@@ -1,0 +1,52 @@
+.ds-section {
+  margin: 48px 0;
+}
+
+.ds-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  gap: 16px;
+}
+
+.ds-section-header--center {
+  justify-content: center;
+  position: relative;
+}
+
+.ds-section-header--center .ds-section-link {
+  position: absolute;
+  right: 0;
+}
+
+.ds-section-title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--dark-gray-2);
+  line-height: 1.3;
+}
+
+.ds-section-link {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--primary);
+  white-space: nowrap;
+  transition: color 0.15s ease;
+}
+
+.ds-section-link:hover {
+  color: var(--tertiary);
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .ds-section-title {
+    font-size: 20px;
+  }
+
+  .ds-section-link {
+    font-size: 15px;
+  }
+}

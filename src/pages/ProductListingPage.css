@@ -1,0 +1,94 @@
+.ds-listing-page {
+  display: grid;
+  grid-template-columns: 308px minmax(0, 1fr);
+  gap: 28px;
+  padding-top: 36px;
+  align-items: start;
+}
+
+.ds-listing-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ds-sort-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ds-sort-label {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--dark-gray-2);
+}
+
+.ds-sort-select {
+  width: 308px;
+  max-width: 100%;
+  height: 60px;
+  padding: 0 16px;
+  font-size: 15px;
+  color: var(--dark-gray-2);
+  background-color: var(--white);
+  border: 1px solid var(--light-gray-2);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.ds-filter-card {
+  width: 308px;
+  max-width: 100%;
+  background-color: var(--white);
+  border-radius: 4px;
+  padding: 24px;
+}
+
+.ds-filter-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ds-filter-card-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--dark-gray-2);
+}
+
+.ds-filter-clear {
+  background: transparent;
+  border: none;
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+
+.ds-filter-clear:hover {
+  text-decoration: underline;
+}
+
+.ds-filter-divider {
+  border: none;
+  border-top: 1px solid var(--light-gray-2);
+  margin: 16px 0 20px;
+}
+
+.ds-listing-results .ds-section {
+  margin-top: 0;
+}
+
+@media (max-width: 960px) {
+  .ds-listing-page {
+    grid-template-columns: 1fr;
+  }
+
+  .ds-sort-select,
+  .ds-filter-card {
+    width: 100%;
+  }
+}

@@ -1,0 +1,55 @@
+.ds-options-wrapper {
+  margin-bottom: 20px;
+}
+
+.ds-options-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--light-gray);
+  margin-bottom: 10px;
+}
+
+.ds-options-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.ds-option-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--white);
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.1s ease;
+}
+
+.ds-option-item--square {
+  min-width: 46px;
+  height: 46px;
+  padding: 0 12px;
+  border: 1px solid var(--light-gray-2);
+}
+
+.ds-option-item--circle {
+  width: 31px;
+  height: 31px;
+  padding: 0;
+  border: 1px solid var(--light-gray-2);
+}
+
+.ds-option-item--text {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--dark-gray-2);
+}
+
+.ds-option-item.selected {
+  border: 2px solid var(--primary);
+}
+
+.ds-option-item--square.ds-option-item--text.selected {
+  background-color: var(--primary);
+  color: var(--white);
+}
